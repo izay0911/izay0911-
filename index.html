@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IzangGlow | Makeup & Beauty</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',fantasy ,sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#fff1f2,#fdf4ff,#ecfeff);
+  color:#374151;
+}
+
+/* NAVIGATION */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px 30px;
+  background:rgba(255,255,255,.8);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:100;
+}
+
+nav h2{
+  color:#ec4899;
+  letter-spacing:1px;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#374151;
+  font-weight:500;
+}
+nav a:hover{
+  color:#ec4899;
+}
+
+/* HERO */
+header{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero img{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #ec4899;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:1rem;
+}
+
+.hero span{
+  color:#ec4899;
+}
+
+.hero p{
+  margin-top:12px;
+  font-size:1.2rem;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:12px 35px;
+  background:#ec4899;
+  color:white;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:800;
+  transition:.3s;
+}
+.btn:hover{
+  background:#db2777;
+  transform:scale(1.05);
+}
+
+/* SECTIONS */
+section{
+  padding:90px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+section h2{
+  text-align:center;
+  color:#ec4899;
+  font-size:1.3rem;
+  margin-bottom:40px;
+}
+
+/* ABOUT */
+.about{
+  text-align:center;
+  font-size:1.0rem;
+  line-height:1.9;
+  max-width:800px;
+  margin:auto;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,.9);
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,.05);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:15px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  color:#ec4899;
+  margin-bottom:10px;
+}
+
+/* PRODUCT TAG */
+.price{
+  color:#16a34a;
+  font-weight:600;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:rgba(255,255,255,.7);
+  font-size:.6rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>IzangGlow</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#tutorials">Tutorials</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div class="hero">
+    <img src="iza.jpeg" alt="Makeup Creator">
+    <h1>Welcome to <span>IzangGlow</span></h1>
+    <p>Your space for makeup tips, tutorials, and beauty finds</p>
+    <a href="#tutorials" class="btn">Explore Beauty</a>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About IzangGlow</h2>
+  <p class="about">
+    IzangGlow is my personal beauty platform where I share makeup tutorials,
+    honest product reviews, and simple tips to help everyone feel confident
+    and beautiful in their own skin.
+  </p>
+</section>
+
+<!-- TUTORIALS -->
+<section id="tutorials">
+  <h2>Makeup Tutorials</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="tutorializay.jpg" alt="Natural Look">
+      <h3>Soft Everyday Glam</h3>
+      <p>A simple tutorial for a clean, natural makeup look perfect for daily wear.</p>
+    </div>
+    <div class="card">
+      <img src="tutorializa.jpg" alt="Glam Look">
+      <h3>Pink Glam Graduation Look</h3>
+      <p>A step-by-step guide for a glowing, glamorous makeup style for your graduation day.</p>
+    </div>
+
+
+    <div class="card">
+      <img src="tutorializang.jpg" alt=" ">
+      <h3>Soft Barbie Look</h3>
+      <p>A step-by-step guide for a glowing, glamorous makeup style for contents.</p>
+    </div>
+    
+    <div class="card">
+      <img src="tutorial.jpg" alt="Glam Look">
+      <h3>Pink Rose Korean Look</h3>
+      <p>A step-by-step guide for a glowing, glamorous makeup stylefor korean look.</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- NAIL PRODUCTS AND LOOKS-->
+<section id="nails">
+  <h2>Nail Designs</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="nailiza.jpg" alt="Natural Look">
+      <h3> Everyday Nail Design </h3>
+      <p>A simple tutorial for a clean, natural nail look perfect for daily wear.</p>
+      <p class= "price">₱250</p>
+    </div>
+
+    <div class="card">
+      <img src="nailizay.jpg" alt="Glam Look">
+      <h3>Bold Nail Design </h3>
+      <p>A step-by-step guide for a glamorous nail design.</p>
+      <p class="price">₱250</p>
+    </div>
+    <div class="card">
+      <img src="nailiza.jpg" alt="Glam Look">
+      <h3>Cute Nail Design</h3>
+      <p>A step-by-step guide for a cute nail design.</p>
+      <p class="price">₱250</p>
+    </div>
+  </div>
+</section> 
+
+<!-- MAKE UP PRODUCTS-->
+<section id="products">
+  <h2>Favorite Products</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="izay.jpg"
+      <h3>Hydrating Lip Tint Set</h3>
+      <p>Lightweight, glossy, and perfect for everyday use.</p>
+      <p class="price">₱399</p>
+    </div>
+
+    <div class="card">
+      <img src="izang.jpg"
+      <h3>Soft Blush Palette Combo</h3>
+      <p>Blendable shades for a natural flushed look plus with a combo of highlighter.</p>
+      <p class="price">₱599</p>
+    </div>
+
+    <div class="card">
+      <img src="iza.jpg"
+      <h3>Glow Foundation</h3>
+      <p>Light coverage with a radiant finish.</p>
+      <p class="price">₱799</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Connect To Glow</h2>
+  <p class="about">
+    Email: izangglow@email.com <br>
+    Instagram: @izangglow.ph <br>
+    TikTok: @izangglow
+  </p>
+</section>
+
+<footer>
+  © 2026 GlowMuse • Beauty in Every Shade 💗
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
